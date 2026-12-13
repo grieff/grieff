@@ -1,17 +1,33 @@
 # Hi, I'm Veronica Conde 👋
 
-Full-Stack Developer based in Ciudad Real, Spain, with 5 years building and maintaining
-production web applications in PHP (Phalcon), MySQL and JavaScript.
+Full-Stack Developer in Ciudad Real, Spain. For the past 5 years I've worked at
+**[aTurnos](https://www.aturnos.com)**, a cloud SaaS for staff scheduling and HR used by
+300+ companies (part of Grupo Octime).
 
-Currently rebuilding my theatre diary in **Next.js, React, TypeScript and MongoDB**,
-and studying for the **AWS Certified AI Practitioner** exam.
+As part of the development team, I work across the product, from the database to the
+web platform, the mobile app and the PWA: shift planning and rotation patterns, absences and holidays,
+shift swaps, overtime and time tracking. Stack: PHP (Phalcon), MySQL, JavaScript, Angular,
+TypeScript, Ionic and Capacitor.
+
+We use AI daily in our workflow: I work with Claude and Claude Code for coding,
+code review, debugging and documentation.
+
+🔭 **Right now:** rebuilding Butaca in Next.js, React, TypeScript and MongoDB ·
+studying for AWS Certified AI Practitioner (Jan 2027)
+
+💼 **Open to:** full-stack roles in Spain, Europe or remote (CET)
 
 ### Projects
-- **[Butaca](https://YOUR-BUTACA-LINK)**: theatre diary in English, Spanish and Korean, with a calendar, stats and posters
-- **[Pinball RS Tracker](https://pinball-rs-tracker.vcondea.workers.dev/)**: Pokédex tracker for Pokémon Pinball Ruby & Sapphire
+| | |
+|---|---|
+| **[Butaca](https://YOUR-BUTACA-LINK)** | Theatre diary in 3 languages, with a calendar, stats and posters stored in the browser · *JavaScript, IndexedDB, i18n* |
+| **[Pinball RS Tracker](https://pinball-rs-tracker.vcondea.workers.dev/)** | Pokédex tracker for Pokémon Pinball Ruby & Sapphire, with filters and progress saving · *JavaScript, ES modules* |
 
 ### Stack
-PHP · Phalcon · MySQL · JavaScript · TypeScript · Angular · Bootstrap · learning React, Next.js & MongoDB
+**Daily:** PHP · Phalcon · MySQL · JavaScript · Bootstrap  
+**Also:** TypeScript · Angular · Ionic · Capacitor · PWA · Git  
+**AI tools:** Claude · Claude Code  
+**Learning:** React · Next.js · MongoDB · AWS
 
 ### Contact
 [LinkedIn](https://linkedin.com/in/vcondealfaro) · vcondealfaro@gmail.com
