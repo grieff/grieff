@@ -1,4 +1,4 @@
-# Hi, I'm Veronica Conde 👋
+# Hi, I'm V Conde 👋
 
 Full-Stack Developer in Ciudad Real, Spain. For the past 5 years I've worked at
 **[aTurnos](https://www.aturnos.com)**, a cloud SaaS for staff scheduling and HR used by
